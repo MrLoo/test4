@@ -11,7 +11,7 @@ package javaapplication30;
 public class JavaApplication30 {
 
     /**
-     * @param args the command line arguments hjjhk
+     * @param args the command line arguments hi
      */
     public static void main(String[] args) {
         // TODO code application logic here
